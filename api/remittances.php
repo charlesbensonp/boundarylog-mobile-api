@@ -3,9 +3,8 @@
 
 require_once __DIR__ . '/_mobile_auth.php';
 
-// Reuse the original BoundaryLog shortage calculation.
-require_once __DIR__ . '/../../it304-3c-pacana-charles-benson/api/_rules.php';
-
+// Load the mobile API's independent BoundaryLog calculation rules.
+require_once __DIR__ . '/_mobile_rules.php';
 $user = require_mobile_user();
 $method = $_SERVER['REQUEST_METHOD'];
 $id = isset($_GET['id']) ? (int)$_GET['id'] : null;
